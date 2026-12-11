@@ -1,0 +1,13 @@
+{
+  "name": "ai-research-workflow",
+  "owner": {
+    "name": "Akademiku Research Workflow"
+  },
+  "plugins": [
+    {
+      "name": "ai-research-workflow",
+      "source": "./",
+      "description": "Suite Mother Skill satu pintu untuk Tahap 01-08 Riset & Penulisan Artikel Ilmiah Berbantuan AI, lengkap dengan 21 skill terpadu utuh, skrip QC deterministik, dan pagar anti-halusinasi/privasi."
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "ai-research-workflow",
+  "version": "1.0.0",
+  "description": "Suite Mother Skill satu pintu untuk Alur Kerja Riset & Penulisan Artikel Ilmiah Berbantuan AI (Tahap 01-08: penemuan topik, uji kelayakan, tinjauan pustaka, perencanaan, pelaksanaan, analisis data, penulisan IMRAD/adaptasi skripsi, dan audit QC pra-submit) dengan 21 skill terpadu utuh dan pagar anti-halusinasi serta privasi.",
+  "author": {
+    "name": "Akademiku Research Workflow"
+  },
+  "homepage": "https://github.com/<YOUR_USERNAME>/<REPO_NAME>",
+  "repository": "https://github.com/<YOUR_USERNAME>/<REPO_NAME>",
+  "skills": "./"
+}

@@ -1,0 +1,39 @@
+# Research Workflow Project Manifest
+project_slug: "<nama-proyek-ringkas>"
+title_working: "<judul-kerja-tentatif>"
+researcher_profile: "novice | experienced_continuing"
+entry_mode: "full_pipeline | skripsi_to_article | single_stage"
+article_archetype: "original_research | car_ptk | r_and_d | narrative_review | systematic_review_prisma"
+language: "id | en"
+target_journal:
+  name: "<nama-jurnal-tujuan>"
+  imrad_variant: "IMRAD | IM-RAD | custom"
+  citation_style: "APA_7"
+  word_limit: null
+current_stage: "01"
+stage_status:
+  "01_discovery": "pending | in_progress | pass | revise"
+  "02_feasibility": "pending | in_progress | pass | revise | pivot"
+  "03_literature_review": "pending | in_progress | pass | revise"
+  "04_research_planning": "pending | in_progress | pass | revise"
+  "05_research_execution": "pending | in_progress | pass | blocked"
+  "06_data_analysis": "pending | in_progress | pass | blocked"
+  "07_academic_writing": "pending | in_progress | pass | revise"
+  "08_quality_control": "pending | in_progress | pass | revise"
+privacy_anonymized: false
+citations_verified_all: false
+ai_tools_used_log:
+  - stage: ""
+    tool_or_model: ""
+    purpose: ""
+    human_verification_status: ""
+artifacts:
+  discovery: "01_topic_discovery.md"
+  feasibility: "02_feasibility_assessment.md"
+  literature_csv: "03_literature_matrix.csv"
+  gap_synthesis: "03_gap_novelty_synthesis.md"
+  research_plan: "04_research_plan.md"
+  execution_log: "05_execution_protocol_and_logbook.md"
+  analysis_report: "06_analysis_report.md"
+  manuscript_draft: "07_manuscript_imrad_template.md"
+  qc_report: "08_qc_audit_and_declaration.md"
