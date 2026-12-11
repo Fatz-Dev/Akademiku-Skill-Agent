@@ -1,0 +1,13 @@
+{
+  "name": "bahasa-skills",
+  "owner": {
+    "name": "Alvin Indra"
+  },
+  "plugins": [
+    {
+      "name": "bahasa-skills",
+      "source": "./",
+      "description": "High-quality, AI-slop-free Indonesian writing skill package: core rules, marketing & social media, website & UX writing, SEO content, and academic writing."
+    }
+  ]
+}

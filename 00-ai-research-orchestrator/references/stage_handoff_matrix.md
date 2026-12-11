@@ -1,0 +1,13 @@
+# Stage Handoff Matrix & Mid-Conversation Reinforcement
+
+This table guides `00-ai-research-orchestrator` when verifying artifact completeness before advancing a project from one stage to the next.
+
+| Transition | Incoming Artifact(s) | Mandatory *Verification Gate* Criteria | Core *Reinforcement* Reminder for the Next Stage |
+|---|---|---|---|
+| **01 → 02** | `01_topic_discovery.md` | At least 1 concrete real-world problem identified + 1–2 candidate topics selected + *Devil's Advocate* objections documented. | Do not fall in love with an initial idea; critically test data availability, timeline, ethics, and contribution potential in Stage 02. |
+| **02 → 03** | `02_feasibility_assessment.md` | Explicit `GO` decision (or an approved `NARROW` scope) across all 6 feasibility dimensions. | AI-generated ideas are not evidence of trends or a *research gap*. In Stage 03, fabricating citations or DOIs is strictly prohibited; use only verified real sources or `[CITATION NEEDED]`. |
+| **03 → 04** | `03_literature_matrix.csv`, `03_gap_novelty_synthesis.md` | Verified literature matrix + *Gap* (4 types) & *Novelty* statements anchored to concrete studies + PRISMA arithmetic `PASS` (if SLR). | Ensure the design, population, instruments, and analytical techniques in Stage 04 can genuinely answer the RQs and align with the target journal's *Author Guidelines*. |
+| **04 → 05** | `04_research_plan.md` | 1-to-1 alignment across `Problem ↔ RQ ↔ Design ↔ Instrument ↔ Analysis` + *Pre-Execution Review* approval. | Zero tolerance for fictitious data or interview transcripts (*fabrication*). Anonymize all participant PII before any AI-assisted processing. |
+| **05 → 06** | `05_execution_protocol_and_logbook.md` + anonymized dataset | Instrument validation documented + PII check `PASS` + actual dataset/field records available. | Compute all statistics using verified Python scripts; report all anomalies and non-significant findings transparently without *falsification*. |
+| **06 → 07** | `06_analysis_report.md` + tables/figures | Figures consistent with the actual dataset + strict separation between *Results* facts and *Discussion seeds*. | Draft *Results* ordered by RQ, *Discussion* structured around the 4 pillars (Slide 17), *Abstract* last, and enforce EN/ID anti-slop rules + `[CITATION NEEDED]` wherever verified sources are not yet available. |
+| **07 → 08** | `07_manuscript_draft.md` | All IMRAD/IM-RAD sections + Conclusion + Abstract + Title complete. | Stage 08 is a *Read-Only Audit* (critical editorial review + *Devil's Advocate*); run the citation and IMRAD verification scripts, and mandatorily attach the AI Disclosure Statement & *Process Record*. |

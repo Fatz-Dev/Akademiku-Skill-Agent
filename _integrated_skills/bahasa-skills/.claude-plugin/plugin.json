@@ -1,0 +1,10 @@
+{
+  "name": "bahasa-skills",
+  "version": "1.3.0",
+  "description": "High-quality, AI-slop-free Indonesian writing skill package: core rules (diction, standard vocabulary, EYD V orthography, register), marketing & social media, website & UX writing, SEO content, and academic writing.",
+  "author": {
+    "name": "Alvin Indra"
+  },
+  "homepage": "https://github.com/alvinindra/bahasa-skills",
+  "repository": "https://github.com/alvinindra/bahasa-skills"
+}

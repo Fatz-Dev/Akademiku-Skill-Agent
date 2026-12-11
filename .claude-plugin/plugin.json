@@ -1,0 +1,11 @@
+{
+  "name": "ai-research-workflow",
+  "version": "1.0.0",
+  "description": "Single-entry Mother Skill suite for the full AI Research & Academic Writing Workflow (Stages 01-08: discovery, feasibility, literature review, planning, execution, data analysis, IMRAD/thesis writing, and pre-submission QC), integrating 21 unabridged research & writing skills with anti-hallucination and privacy guardrails.",
+  "author": {
+    "name": "Akademiku Research Workflow"
+  },
+  "homepage": "https://github.com/<YOUR_USERNAME>/<REPO_NAME>",
+  "repository": "https://github.com/<YOUR_USERNAME>/<REPO_NAME>",
+  "skills": "./"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "ai-research-workflow",
+  "owner": {
+    "name": "Akademiku Research Workflow"
+  },
+  "plugins": [
+    {
+      "name": "ai-research-workflow",
+      "source": "./",
+      "description": "Single-entry Mother Skill suite for Stages 01-08 of AI Research & Academic Writing, with 21 unabridged integrated skills, deterministic QC scripts, and strict anti-hallucination/privacy guardrails."
+    }
+  ]
+}
